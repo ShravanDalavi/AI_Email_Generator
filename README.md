@@ -44,7 +44,7 @@ AI_Email_Generator/
 ├─ .env.example
 └─ .streamlit/config.toml
 ```
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/shravandalavi/ai_email_generator?utm_source=readme&utm_medium=badge)
+<img width="4120" height="6428" alt="image" src="https://github.com/user-attachments/assets/86046515-8cf7-4e6b-8bf9-e8cb0dbdd544" />
 
 ## Prerequisites
 
